@@ -1,7 +1,5 @@
 # Omni-data-YYL
 
-由 Jim3503 发布的桌面数据工作台，基于 DeepSeek Harness 构建，并非 DeepSeek 官方桌面客户端。
-
 ## 下载与安装
 
 从 [最新正式版](https://github.com/Jim3503/Omni-data-YYL-releases/releases/latest) 选择安装包：
